@@ -1,0 +1,807 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="5c765e7e41d3de64cbcaa6aa2e77d6a8" tvg-chno="1",24
+http://176.65.146.104:9981/stream/channelid/2120119900?profile=pass
+#EXTINF:-1 tvg-id="7b6cfacaaf88dd65064f916b23358168" tvg-chno="1",24 HD
+http://176.65.146.104:9981/stream/channelid/1257925755?profile=pass
+#EXTINF:-1 tvg-id="652936ed5b8aaf8e19d55d5de3a3e91b" tvg-chno="1",KANAL 7 HD
+http://176.65.146.104:9981/stream/channelid/1832266085?profile=pass
+#EXTINF:-1 tvg-id="b96313635e3c87d35e002bee1e172475" tvg-chno="1",TVNET HD
+http://176.65.146.104:9981/stream/channelid/1662215097?profile=pass
+#EXTINF:-1 tvg-id="5aa6052b37c12a6fb3af6345d61a2fec" tvg-chno="1",ULKE TV HD
+http://176.65.146.104:9981/stream/channelid/721790554?profile=pass
+#EXTINF:-1 tvg-id="c3e93207cb82f682db73586f2ad38e9d" tvg-chno="2",360
+http://176.65.146.104:9981/stream/channelid/120777155?profile=pass
+#EXTINF:-1 tvg-id="d9241c706072754f681bad3b901876b3" tvg-chno="2",360 HD
+http://176.65.146.104:9981/stream/channelid/1880892633?profile=pass
+#EXTINF:-1 tvg-id="51b8a75fdecca13fadc9feb366b3841d" tvg-chno="3",ALEM FM
+http://176.65.146.104:9981/stream/channelid/1604827217?profile=pass
+#EXTINF:-1 tvg-id="7c38c01e883a97f223050ee6720f7166" tvg-chno="3",TV 4 HD
+http://176.65.146.104:9981/stream/channelid/515913852?profile=pass
+#EXTINF:-1 tvg-id="d2927754ac8dab1fc53cefb886d95034" tvg-chno="4",LIG RADYO
+http://176.65.146.104:9981/stream/channelid/1417122514?profile=pass
+#EXTINF:-1 tvg-id="cf7dc880d3e28ae9e8ff22110f8dcb1a" tvg-chno="5",TEK.KOOR.
+http://176.65.146.104:9981/stream/channelid/13139407?profile=pass
+#EXTINF:-1 tvg-id="0b2d21b2aba3e98fb556083cb46b1ed8" tvg-chno="275",iTVGAMETEST
+http://176.65.146.104:9981/stream/channelid/841035019?profile=pass
+#EXTINF:-1 tvg-id="ac80581ac54de17464d68b8a928af1e6" tvg-chno="1101",KANAL D
+http://176.65.146.104:9981/stream/channelid/442007724?profile=pass
+#EXTINF:-1 tvg-id="779c504ef1819863b867bc15c17b7ac2" tvg-chno="1105",NHK WORLD-JPN
+http://176.65.146.104:9981/stream/channelid/1313905783?profile=pass
+#EXTINF:-1 tvg-id="02e92c418e34449dfa7eaeb8b7e8fad9" tvg-chno="1115",CARTOON NETWORK
+http://176.65.146.104:9981/stream/channelid/1093462274?profile=pass
+#EXTINF:-1 tvg-id="bb4682e12473b485187ba95305ad6db8" tvg-chno="1121",İLKE TV
+http://176.65.146.104:9981/stream/channelid/1635927739?profile=pass
+#EXTINF:-1 tvg-id="233bc9f87f3840a0881375637c6c5f29" tvg-chno="1158",DA VINCI
+http://176.65.146.104:9981/stream/channelid/2026453795?profile=pass
+#EXTINF:-1 tvg-id="437d2e5c6ab111cc3233d6504efb185a" tvg-chno="1159",AZOOMEE
+http://176.65.146.104:9981/stream/channelid/1546550595?profile=pass
+#EXTINF:-1 tvg-id="83e22cb22ce96f5428035b6054cec4c3" tvg-chno="1301",CNN TÜRK
+http://176.65.146.104:9981/stream/channelid/841802371?profile=pass
+#EXTINF:-1 tvg-id="2e9f55fee9c6af43087425700d6ef438" tvg-chno="1303",TV2
+http://176.65.146.104:9981/stream/channelid/2119540526?profile=pass
+#EXTINF:-1 tvg-id="7b75747c6c257247c3f9557e6406d1e8" tvg-chno="1304",RUMELİ TV
+http://176.65.146.104:9981/stream/channelid/2088007035?profile=pass
+#EXTINF:-1 tvg-id="8f5affda472d92f594fb45ab35d63d6b" tvg-chno="1305",ASFTV
+http://176.65.146.104:9981/stream/channelid/1526684303?profile=pass
+#EXTINF:-1 tvg-id="a1162c2f5a2f41009db8e3e36953c723" tvg-chno="1307",DREAM TÜRK
+http://176.65.146.104:9981/stream/channelid/791418529?profile=pass
+#EXTINF:-1 tvg-id="7e6442475b3b4ce41ce502476815e227" tvg-chno="1309",EURO D HD
+http://176.65.146.104:9981/stream/channelid/1195533438?profile=pass
+#EXTINF:-1 tvg-id="3054537f278f28eee5c85c06519b51d9" tvg-chno="1318",TV 8 INT
+http://176.65.146.104:9981/stream/channelid/2136167472?profile=pass
+#EXTINF:-1 tvg-id="06b02993f2d504237b077a73820f673e" tvg-chno="1320",TELE 1 HD
+http://176.65.146.104:9981/stream/channelid/321499142?profile=pass
+#EXTINF:-1 tvg-id="a3f61cf82d8c6a513dcbecba35ef3ffe" tvg-chno="1321",TELE 1
+http://176.65.146.104:9981/stream/channelid/2015164067?profile=pass
+#EXTINF:-1 tvg-id="7ba09809c30938c7a9b5997bab1d6d82" tvg-chno="1325",D anadolu
+http://176.65.146.104:9981/stream/channelid/160997499?profile=pass
+#EXTINF:-1 tvg-id="d2c7501d28ea2ac21c819a3291c5c17d" tvg-chno="1335",ASFTV
+http://176.65.146.104:9981/stream/channelid/491833298?profile=pass
+#EXTINF:-1 tvg-id="7d0f4e35cc0d07cfae53df527b01cebd" tvg-chno="1339",RUMELİ TV
+http://176.65.146.104:9981/stream/channelid/894308221?profile=pass
+#EXTINF:-1 tvg-id="67da2029aabf9ebfbccf6cf39def1b70" tvg-chno="1343",EKİNTÜRK TV
+http://176.65.146.104:9981/stream/channelid/690018919?profile=pass
+#EXTINF:-1 tvg-id="b1b4364326219574ba988ae91c3e5655" tvg-chno="1375",SLOWTÜRK
+http://176.65.146.104:9981/stream/channelid/1127658673?profile=pass
+#EXTINF:-1 tvg-id="1002f3910cb88140273a743e2ca9d144" tvg-chno="1379",RD SEYMEN
+http://176.65.146.104:9981/stream/channelid/301138448?profile=pass
+#EXTINF:-1 tvg-id="d85235c2684ce1e90cec94e60540cb2e" tvg-chno="1380",45'lik
+http://176.65.146.104:9981/stream/channelid/1110790872?profile=pass
+#EXTINF:-1 tvg-id="8ccfd5b3e4f4c12c4016077c6c421872" tvg-chno="1381",METRO FM
+http://176.65.146.104:9981/stream/channelid/869650316?profile=pass
+#EXTINF:-1 tvg-id="5d692aad96a935ce5c6adc78cecc8345" tvg-chno="1383",SÜPER FM
+http://176.65.146.104:9981/stream/channelid/757754205?profile=pass
+#EXTINF:-1 tvg-id="96924cc1b76ab2953d6761908acf17e4" tvg-chno="1385",JOYTÜRK FM
+http://176.65.146.104:9981/stream/channelid/1095537302?profile=pass
+#EXTINF:-1 tvg-id="cb06af74e355efb3f9b76071efcd5d1f" tvg-chno="1387",VIRGIN RADIO TÜRKİYE
+http://176.65.146.104:9981/stream/channelid/1957627595?profile=pass
+#EXTINF:-1 tvg-id="4fc832d163af472aa0b87c3612b41be2" tvg-chno="1389",JOY FM TÜRKİYE
+http://176.65.146.104:9981/stream/channelid/1362282575?profile=pass
+#EXTINF:-1 tvg-id="5dcf12a0c9ba3591379ede667fdead1c" tvg-chno="1391",SERVICE 1
+http://176.65.146.104:9981/stream/channelid/538103645?profile=pass
+#EXTINF:-1 tvg-id="199e3a85ab45dd86f48eee761e7cb973" tvg-chno="1393",SERVICE 2
+http://176.65.146.104:9981/stream/channelid/87727641?profile=pass
+#EXTINF:-1 tvg-id="991773daff858e4d18ee0650e7bfdac8" tvg-chno="1399",Kalp FM
+http://176.65.146.104:9981/stream/channelid/1517492121?profile=pass
+#EXTINF:-1 tvg-id="cec601b18b52c6d152cd34c2456b7737" tvg-chno="1701",KANAL D HD
+http://176.65.146.104:9981/stream/channelid/822200014?profile=pass
+#EXTINF:-1 tvg-id="b8a7375d408e6dafdf65af94b5f151bf" tvg-chno="1702",CNN TÜRK HD
+http://176.65.146.104:9981/stream/channelid/1563928504?profile=pass
+#EXTINF:-1 tvg-id="a1d3d73fbb74e4a5f6a909a251402948" tvg-chno="1703",TV2 HD
+http://176.65.146.104:9981/stream/channelid/1071109025?profile=pass
+#EXTINF:-1 tvg-id="75a2e86bc8bbf62c25ce0dab99b90f56" tvg-chno="1704",EUROSPORT 1
+http://176.65.146.104:9981/stream/channelid/1810408053?profile=pass
+#EXTINF:-1 tvg-id="1acac931a218d19a864d029bf55fe747" tvg-chno="1705",EUROSPORT 2
+http://176.65.146.104:9981/stream/channelid/835308058?profile=pass
+#EXTINF:-1 tvg-id="f3b675203c563c905741f82bf3c9265c" tvg-chno="1706",DREAM TÜRK
+http://176.65.146.104:9981/stream/channelid/544585459?profile=pass
+#EXTINF:-1 tvg-id="ab6fd622a3d9f17c2966619727b74099" tvg-chno="1707",LİDER HABER HD
+http://176.65.146.104:9981/stream/channelid/584478635?profile=pass
+#EXTINF:-1 tvg-id="f50f617f590577a82e88b96d24484d5c" tvg-chno="1708",COSMO EN
+http://176.65.146.104:9981/stream/channelid/2137067509?profile=pass
+#EXTINF:-1 tvg-id="252f02fc114e61aa2714a0b236376439" tvg-chno="1709",ÇOCUKSMART
+http://176.65.146.104:9981/stream/channelid/2080517925?profile=pass
+#EXTINF:-1 tvg-id="a663f1de77c7b40939f81dcf487cd2d7" tvg-chno="1710",T.A.Y TV
+http://176.65.146.104:9981/stream/channelid/1592877990?profile=pass
+#EXTINF:-1 tvg-id="36cec715cd61c8045365e89637499a4f" tvg-chno="1711",CNN INTERNATIONAL
+http://176.65.146.104:9981/stream/channelid/365415990?profile=pass
+#EXTINF:-1 tvg-id="ebf574cc015f1052994740fbf868017d" tvg-chno="1712",LOVE NATURE
+http://176.65.146.104:9981/stream/channelid/1282733547?profile=pass
+#EXTINF:-1 tvg-id="b646288af30aa7c2101a34b8be11ad07" tvg-chno="1713",BBC EARTH
+http://176.65.146.104:9981/stream/channelid/170411702?profile=pass
+#EXTINF:-1 tvg-id="27f1420b05aab97f4da649ecb9a632b2" tvg-chno="1714",SPORSMART 2
+http://176.65.146.104:9981/stream/channelid/188936487?profile=pass
+#EXTINF:-1 tvg-id="d5b963d9ba40343cf22e59e46d44c8a7" tvg-chno="1717",SPORTSTV
+http://176.65.146.104:9981/stream/channelid/1499707861?profile=pass
+#EXTINF:-1 tvg-id="9eade78d1f58fab9887813091c201d60" tvg-chno="1719",YENİ KOCAELİ TV
+http://176.65.146.104:9981/stream/channelid/233287070?profile=pass
+#EXTINF:-1 tvg-id="b5216b8fccedb41f7b62a80197b3441f" tvg-chno="1901",DISCOVERY CHANNEL
+http://176.65.146.104:9981/stream/channelid/258679221?profile=pass
+#EXTINF:-1 tvg-id="008452a3aa9f55037262bcbbdd88fec0" tvg-chno="1902",DREAM TV
+http://176.65.146.104:9981/stream/channelid/592610304?profile=pass
+#EXTINF:-1 tvg-id="dba7b6c5317d59c747950b6b00774c40" tvg-chno="1903",SPORSMART
+http://176.65.146.104:9981/stream/channelid/1169598427?profile=pass
+#EXTINF:-1 tvg-id="3d928d1e9c517274219075dbc971ef62" tvg-chno="1904",VIASAT HISTORY
+http://176.65.146.104:9981/stream/channelid/512594493?profile=pass
+#EXTINF:-1 tvg-id="46c422e9fc16065cb148f9043da12ae7" tvg-chno="1905",FILMSCREEN INTERNATIONAL
+http://176.65.146.104:9981/stream/channelid/1763886150?profile=pass
+#EXTINF:-1 tvg-id="b4792c6974dd8c0847a8f17b57ecc621" tvg-chno="1906",BBC WORLD NEWS
+http://176.65.146.104:9981/stream/channelid/1764522420?profile=pass
+#EXTINF:-1 tvg-id="62f44b31731bd6c10955d22338b5e3ba" tvg-chno="1907",FASHION TV
+http://176.65.146.104:9981/stream/channelid/827061346?profile=pass
+#EXTINF:-1 tvg-id="8f08a06c3fa087dfdbf9df1a975ef213" tvg-chno="1908",NATURE ESCAPE
+http://176.65.146.104:9981/stream/channelid/1822427279?profile=pass
+#EXTINF:-1 tvg-id="e1875d990f1db4f5700a985226be77ce" tvg-chno="1909",DİZİ PREMIUM
+http://176.65.146.104:9981/stream/channelid/425560033?profile=pass
+#EXTINF:-1 tvg-id="9e6b1d52aa502a49d49dc1f14e5060e1" tvg-chno="1910",MOVIE CLASSIC
+http://176.65.146.104:9981/stream/channelid/1377659806?profile=pass
+#EXTINF:-1 tvg-id="44dfe65ae0db5e9b69ee3cf1ccb2b0e3" tvg-chno="1911",MOVIE TÜRK
+http://176.65.146.104:9981/stream/channelid/1525079876?profile=pass
+#EXTINF:-1 tvg-id="dedcc53a5ceab7b62be292983ca4d2fc" tvg-chno="1912",BABY TV
+http://176.65.146.104:9981/stream/channelid/986045662?profile=pass
+#EXTINF:-1 tvg-id="7fa88940032a72892b23644d70230892" tvg-chno="1913",ID
+http://176.65.146.104:9981/stream/channelid/1082763391?profile=pass
+#EXTINF:-1 tvg-id="e6804d28cab845c28c53a81ba08d0b0a" tvg-chno="1914",DİZİSMART MAX
+http://176.65.146.104:9981/stream/channelid/676167910?profile=pass
+#EXTINF:-1 tvg-id="1966f21244f78a79fa2a7be564bafe0a" tvg-chno="1915",DOCUSCREEN
+http://176.65.146.104:9981/stream/channelid/317875737?profile=pass
+#EXTINF:-1 tvg-id="aaabcb47312bff3ff7cd093fd261ad19" tvg-chno="1916",CARTOONITO
+http://176.65.146.104:9981/stream/channelid/1204530090?profile=pass
+#EXTINF:-1 tvg-id="726b82e186a27d81425f135a9a640c88" tvg-chno="1917",NATURE ESCAPE
+http://176.65.146.104:9981/stream/channelid/1635937138?profile=pass
+#EXTINF:-1 tvg-id="777b006e03cba79a7642a97830713c14" tvg-chno="1918",COSMOSPORTS
+http://176.65.146.104:9981/stream/channelid/1845525367?profile=pass
+#EXTINF:-1 tvg-id="dded49ebaf411ae5d5bd14d32e7ef303" tvg-chno="1920",2000'ler
+http://176.65.146.104:9981/stream/channelid/1800007133?profile=pass
+#EXTINF:-1 tvg-id="b64fcf00522ea7a3abf4f550b0322f2e" tvg-chno="1921",'90'lar
+http://176.65.146.104:9981/stream/channelid/13586358?profile=pass
+#EXTINF:-1 tvg-id="364c75b28ae4a31c03b379342f543f04" tvg-chno="1922",'80'ler
+http://176.65.146.104:9981/stream/channelid/846548022?profile=pass
+#EXTINF:-1 tvg-id="d4ac4e0844e4b7551209ad326cd86b63" tvg-chno="1923",Soho '70s
+http://176.65.146.104:9981/stream/channelid/139373780?profile=pass
+#EXTINF:-1 tvg-id="b0270a0bf0ec1b1fa01e5db265237b7e" tvg-chno="1924",'60'lar
+http://176.65.146.104:9981/stream/channelid/185214896?profile=pass
+#EXTINF:-1 tvg-id="539007e565093f94c9d0d36f2479ca66" tvg-chno="1926",DANCEFLOOR FILLERS
+http://176.65.146.104:9981/stream/channelid/1694994515?profile=pass
+#EXTINF:-1 tvg-id="9a510362da555c19677ed66c01843983" tvg-chno="1934",TÜRKÇE POP
+http://176.65.146.104:9981/stream/channelid/1644384666?profile=pass
+#EXTINF:-1 tvg-id="136780a702e2ec57a2cc0e476c4ad2f2" tvg-chno="1935",DEEP BLUES
+http://176.65.146.104:9981/stream/channelid/662726419?profile=pass
+#EXTINF:-1 tvg-id="43170eab1ae28200fd2130a01a1ebf5e" tvg-chno="1936",HOT COUNTRY UK
+http://176.65.146.104:9981/stream/channelid/722343747?profile=pass
+#EXTINF:-1 tvg-id="7b66e6868fa77d934286b375082b2dcd" tvg-chno="1937",RIDDIM
+http://176.65.146.104:9981/stream/channelid/115762811?profile=pass
+#EXTINF:-1 tvg-id="2432af472287c7c201c21948ed4e6d31" tvg-chno="1938",HIP HOP
+http://176.65.146.104:9981/stream/channelid/1202663972?profile=pass
+#EXTINF:-1 tvg-id="456411882d41d03bfb8f0e1a99a82585" tvg-chno="1939",TRANCE
+http://176.65.146.104:9981/stream/channelid/135357509?profile=pass
+#EXTINF:-1 tvg-id="d55a36df42fb9e6ed2c48ff24c4817d0" tvg-chno="1940",LATINO TROPICAL
+http://176.65.146.104:9981/stream/channelid/1597397717?profile=pass
+#EXTINF:-1 tvg-id="9169da3d7a1051e2a0daac34ed664126" tvg-chno="1942",GROOVE (DISCO & FUNK)
+http://176.65.146.104:9981/stream/channelid/1037724049?profile=pass
+#EXTINF:-1 tvg-id="f9336dc44d37cd06c87d9f394e11ad3a" tvg-chno="1943",THE CHILL LOUNGE
+http://176.65.146.104:9981/stream/channelid/1148007417?profile=pass
+#EXTINF:-1 tvg-id="11c04c63fd883af216df7f1bad9d5d7c" tvg-chno="1944",FOLK ROOTS
+http://176.65.146.104:9981/stream/channelid/1665974289?profile=pass
+#EXTINF:-1 tvg-id="e2e9315f28e40581645323a3222da1d2" tvg-chno="1945",ROCK'N ROLL
+http://176.65.146.104:9981/stream/channelid/1597106658?profile=pass
+#EXTINF:-1 tvg-id="63de783e77d0c1edd0119d6aa2e6b31b" tvg-chno="1946",ROCK ANTHEMS
+http://176.65.146.104:9981/stream/channelid/1048108643?profile=pass
+#EXTINF:-1 tvg-id="e2901f9d94549b546c3b229f93d36de8" tvg-chno="1948",SILK (LOVE SONGS)
+http://176.65.146.104:9981/stream/channelid/488607970?profile=pass
+#EXTINF:-1 tvg-id="23a5824552c8d2f54a00fc56ce87ebb5" tvg-chno="1950",TÜRKÇE MÜZİK
+http://176.65.146.104:9981/stream/channelid/1166189859?profile=pass
+#EXTINF:-1 tvg-id="06bc8151c4e21c57ea27a60cef80285e" tvg-chno="1951",TÜRK SANAT MÜZİĞİ
+http://176.65.146.104:9981/stream/channelid/1367456774?profile=pass
+#EXTINF:-1 tvg-id="f0f00e5e9935f0745d24b18db78af366" tvg-chno="1952",TURKISH SILK
+http://176.65.146.104:9981/stream/channelid/1578037488?profile=pass
+#EXTINF:-1 tvg-id="d9b334082c8571b0f8409c4c7e8ac1e1" tvg-chno="1953",HOUSE
+http://176.65.146.104:9981/stream/channelid/137671641?profile=pass
+#EXTINF:-1 tvg-id="65944af51b892ca3e44159927ea4744b" tvg-chno="1955",ROMANCE LATINO
+http://176.65.146.104:9981/stream/channelid/1967821925?profile=pass
+#EXTINF:-1 tvg-id="47da15cec0f62b5c85c93eec0110b9ab" tvg-chno="1956",NICE & COZY
+http://176.65.146.104:9981/stream/channelid/1310054983?profile=pass
+#EXTINF:-1 tvg-id="46b04cb1032363b10adb7b5f1e1f023b" tvg-chno="1957",EASY LISTENING
+http://176.65.146.104:9981/stream/channelid/827109446?profile=pass
+#EXTINF:-1 tvg-id="fe7659cc0deb25a216f612f18b6c29a4" tvg-chno="1961",MEDITERRANEAN MUSIC
+http://176.65.146.104:9981/stream/channelid/1280931582?profile=pass
+#EXTINF:-1 tvg-id="100091e7f6a7a267c4f649a50fa35d0c" tvg-chno="1962",GREATEST HITS
+http://176.65.146.104:9981/stream/channelid/1737555984?profile=pass
+#EXTINF:-1 tvg-id="77bf524c8006e4b6fb1f351886112552" tvg-chno="1963",HIT LIST
+http://176.65.146.104:9981/stream/channelid/1280491383?profile=pass
+#EXTINF:-1 tvg-id="1dfb371416febede77701e36f536fe83" tvg-chno="1964",URBAN BEATS
+http://176.65.146.104:9981/stream/channelid/339213085?profile=pass
+#EXTINF:-1 tvg-id="8151def4185a81b58afa6547e4c3f080" tvg-chno="1965",DANCE CLUBBIN'
+http://176.65.146.104:9981/stream/channelid/1960726913?profile=pass
+#EXTINF:-1 tvg-id="e59cd9d90483981452ea66a148d7391c" tvg-chno="1966",MAXIMUM PARTY
+http://176.65.146.104:9981/stream/channelid/1507433701?profile=pass
+#EXTINF:-1 tvg-id="eca9558d53c6e92035f288947aff3e2a" tvg-chno="1968",AROUND THE WORLD
+http://176.65.146.104:9981/stream/channelid/223717868?profile=pass
+#EXTINF:-1 tvg-id="21b4ba432855d54b29294dd29c669b47" tvg-chno="1969",BROADWAY
+http://176.65.146.104:9981/stream/channelid/1136309281?profile=pass
+#EXTINF:-1 tvg-id="074d462f8a596021ae42d9541a926a36" tvg-chno="1970",OPERA
+http://176.65.146.104:9981/stream/channelid/793136391?profile=pass
+#EXTINF:-1 tvg-id="68a21d7ee17eca6845e5c3f649f588ad" tvg-chno="1971",BAROQUE
+http://176.65.146.104:9981/stream/channelid/2115871336?profile=pass
+#EXTINF:-1 tvg-id="6e06035e1a114bb2aa923068923d289d" tvg-chno="1972",POPCORN
+http://176.65.146.104:9981/stream/channelid/1577256558?profile=pass
+#EXTINF:-1 tvg-id="3ac61827cf663abfd7ba554dd56826ed" tvg-chno="1973",TANGO
+http://176.65.146.104:9981/stream/channelid/655935034?profile=pass
+#EXTINF:-1 tvg-id="630879f7e2fd6c98ff9e753ddb340d2b" tvg-chno="1977",TÜRKÇE POP
+http://176.65.146.104:9981/stream/channelid/2004420707?profile=pass
+#EXTINF:-1 tvg-id="d684bf83090082fdaadd06f6e984f0db" tvg-chno="1978",TURKISH SILK
+http://176.65.146.104:9981/stream/channelid/62883030?profile=pass
+#EXTINF:-1 tvg-id="6eddfe6835976cda2a04ddbc115a646d" tvg-chno="3892",CAM - OAD
+http://176.65.146.104:9981/stream/channelid/1761533294?profile=pass
+#EXTINF:-1 tvg-id="d4e54a05519786711d924139cd0e4b64" tvg-chno="3894",OAD HMX
+http://176.65.146.104:9981/stream/channelid/88794580?profile=pass
+#EXTINF:-1 tvg-id="7ff9487afe5d2cd672b5ee8e9dee178b" tvg-chno="3896",OAD HMX CONNECTED
+http://176.65.146.104:9981/stream/channelid/2051602815?profile=pass
+#EXTINF:-1 tvg-id="8c80683f8f0b76ec5767d64492b3c6b7" tvg-chno="5311",90'S HITS
+http://176.65.146.104:9981/stream/channelid/1063813260?profile=pass
+#EXTINF:-1 tvg-id="b674f2e0f48b5521f9c7a015f465d089" tvg-chno="5312",80'S HITS
+http://176.65.146.104:9981/stream/channelid/1626502326?profile=pass
+#EXTINF:-1 tvg-id="171ed015993d48e0f22feef0d9897322" tvg-chno="5314",CONCERTS
+http://176.65.146.104:9981/stream/channelid/365960727?profile=pass
+#EXTINF:-1 tvg-id="33c80532d092980086e6621bf2d924d6" tvg-chno="5315",AMERICA'S CLASSICS
+http://176.65.146.104:9981/stream/channelid/839239731?profile=pass
+#EXTINF:-1 tvg-id="a2dcea526df7c7f6ba7d219593e1f967" tvg-chno="5318",ENERGETIC
+http://176.65.146.104:9981/stream/channelid/1391123618?profile=pass
+#EXTINF:-1 tvg-id="a6891691e3aece432111d83b34fc60ea" tvg-chno="5322",BLUES
+http://176.65.146.104:9981/stream/channelid/286689702?profile=pass
+#EXTINF:-1 tvg-id="10116f34ab39c06740257198c6774911" tvg-chno="5328",HIP HOP R&B
+http://176.65.146.104:9981/stream/channelid/879694096?profile=pass
+#EXTINF:-1 tvg-id="53a797872394999f35012e4fb970b9b2" tvg-chno="5329",EASY LISTENING
+http://176.65.146.104:9981/stream/channelid/127379283?profile=pass
+#EXTINF:-1 tvg-id="84507fd2714fca69f3cfdc09c1392b73" tvg-chno="5332",DREAMY
+http://176.65.146.104:9981/stream/channelid/1384075396?profile=pass
+#EXTINF:-1 tvg-id="98f9d604e4b016859c6c6e136d54c7ee" tvg-chno="5335",HAPPY
+http://176.65.146.104:9981/stream/channelid/81197464?profile=pass
+#EXTINF:-1 tvg-id="ae5e20eb317a864615cc290c7f07aef9" tvg-chno="5347",5+1 CONCERTS
+http://176.65.146.104:9981/stream/channelid/1797283502?profile=pass
+#EXTINF:-1 tvg-id="e33707a67c87fb132ba90b66efb1ef10" tvg-chno="5350",BEST FM
+http://176.65.146.104:9981/stream/channelid/638007267?profile=pass
+#EXTINF:-1 tvg-id="8324e8685aa98f7ab0b5f5bdac155c83" tvg-chno="5354",GREEK SONGS
+http://176.65.146.104:9981/stream/channelid/1760044163?profile=pass
+#EXTINF:-1 tvg-id="27f4e5bcff386c30ac2fc9395eff09b6" tvg-chno="10300",ATV
+http://176.65.146.104:9981/stream/channelid/1021703207?profile=pass
+#EXTINF:-1 tvg-id="18095534e8e412e78b8881d91556bb2b" tvg-chno="10301",A HABER
+http://176.65.146.104:9981/stream/channelid/877988120?profile=pass
+#EXTINF:-1 tvg-id="e52786187d167e7d9ad47ced83ea7307" tvg-chno="10302",A SPOR
+http://176.65.146.104:9981/stream/channelid/411445221?profile=pass
+#EXTINF:-1 tvg-id="376bd3923ef91db2859db3cf7f0a8907" tvg-chno="10303",minikaCOCUK
+http://176.65.146.104:9981/stream/channelid/315845431?profile=pass
+#EXTINF:-1 tvg-id="afe5ad7aadca1d3dc6b3cf2ae2eff01a" tvg-chno="10304",minikaGO
+http://176.65.146.104:9981/stream/channelid/2058216879?profile=pass
+#EXTINF:-1 tvg-id="e7ada91847a6cae774c2ff40124328c6" tvg-chno="10305",ATV HD
+http://176.65.146.104:9981/stream/channelid/413773287?profile=pass
+#EXTINF:-1 tvg-id="bacfae2208f5c9bfafdce7fc28f25152" tvg-chno="10306",A HABER HD
+http://176.65.146.104:9981/stream/channelid/581881786?profile=pass
+#EXTINF:-1 tvg-id="398319c98110951319f1cfbff315babb" tvg-chno="10307",A SPOR HD
+http://176.65.146.104:9981/stream/channelid/1226408761?profile=pass
+#EXTINF:-1 tvg-id="12c3e0c270bd9938c3d40b622035d4c7" tvg-chno="10314",A2
+http://176.65.146.104:9981/stream/channelid/1122026258?profile=pass
+#EXTINF:-1 tvg-id="753ca6263c97918c3fbb1675638cdc38" tvg-chno="10400",atv avrupa
+http://176.65.146.104:9981/stream/channelid/648428661?profile=pass
+#EXTINF:-1 tvg-id="6d87256e7a2df19e5f017e335811cc77" tvg-chno="10401",A HABER
+http://176.65.146.104:9981/stream/channelid/1847953261?profile=pass
+#EXTINF:-1 tvg-id="e70434f591e47180295680f044ea7262" tvg-chno="10500",TRT 1
+http://176.65.146.104:9981/stream/channelid/1966343399?profile=pass
+#EXTINF:-1 tvg-id="4557da19dfcb762b0a6ab14c5727f227" tvg-chno="10501",TRT HABER
+http://176.65.146.104:9981/stream/channelid/433739589?profile=pass
+#EXTINF:-1 tvg-id="fb13f790c2a716fc3b4bf17d19028cae" tvg-chno="10502",TRT TURK
+http://176.65.146.104:9981/stream/channelid/284627963?profile=pass
+#EXTINF:-1 tvg-id="4614645cfec0dada39381d9cab43d3da" tvg-chno="10503",TRT 3-SPOR
+http://176.65.146.104:9981/stream/channelid/1550062662?profile=pass
+#EXTINF:-1 tvg-id="41361c27d79ca452824977964d03c853" tvg-chno="10504",TRT COCUK
+http://176.65.146.104:9981/stream/channelid/656160321?profile=pass
+#EXTINF:-1 tvg-id="bacf65066191b9bf051f89917234f67f" tvg-chno="10505",TRT BELGESEL
+http://176.65.146.104:9981/stream/channelid/107335610?profile=pass
+#EXTINF:-1 tvg-id="6d07325a84cb594cebef768fb6f45474" tvg-chno="10506",TRT2 HD
+http://176.65.146.104:9981/stream/channelid/1513228141?profile=pass
+#EXTINF:-1 tvg-id="dccd4108f6d6a0dec3c4eadfff1a5053" tvg-chno="10507",TRT MUZIK
+http://176.65.146.104:9981/stream/channelid/138530268?profile=pass
+#EXTINF:-1 tvg-id="8890b9002c6e310eee37b8015503709f" tvg-chno="10511",TRT FM
+http://176.65.146.104:9981/stream/channelid/12161160?profile=pass
+#EXTINF:-1 tvg-id="44e68ae1e4f913290424bf364114e278" tvg-chno="10514",VOT WORLD
+http://176.65.146.104:9981/stream/channelid/1636492868?profile=pass
+#EXTINF:-1 tvg-id="08fadcdfb73cf0597355c5ad24c8f16b" tvg-chno="10515",TSR TURKCE
+http://176.65.146.104:9981/stream/channelid/1608317448?profile=pass
+#EXTINF:-1 tvg-id="de1f3f60242a9a1c224d46a728c0ee0b" tvg-chno="10516",Meteorolojinin Sesi
+http://176.65.146.104:9981/stream/channelid/1614749662?profile=pass
+#EXTINF:-1 tvg-id="26a66dad2ea0c37ea467719959548a0b" tvg-chno="10517",VOT WEST
+http://176.65.146.104:9981/stream/channelid/762160678?profile=pass
+#EXTINF:-1 tvg-id="5835fdab85a185c57e171c5ac958afef" tvg-chno="10519",TRT NAGME
+http://176.65.146.104:9981/stream/channelid/738014552?profile=pass
+#EXTINF:-1 tvg-id="dba1df76d9c7fd417101d3d769351574" tvg-chno="10520",TRT Memleketim FM
+http://176.65.146.104:9981/stream/channelid/1994367451?profile=pass
+#EXTINF:-1 tvg-id="88ffda87b5712a2c96825589af58930d" tvg-chno="10521",TRT TURKU
+http://176.65.146.104:9981/stream/channelid/131792776?profile=pass
+#EXTINF:-1 tvg-id="2eb6a5bfb4ccf828ac658696c9ffb424" tvg-chno="10522",INTERCOM
+http://176.65.146.104:9981/stream/channelid/1067824686?profile=pass
+#EXTINF:-1 tvg-id="154de0de375e9b20d64568933521e2bd" tvg-chno="10523",VOT EAST
+http://176.65.146.104:9981/stream/channelid/1591758101?profile=pass
+#EXTINF:-1 tvg-id="53bbc743e9f82412e9c039eaab44c958" tvg-chno="10525",TRT SPOR YILDIZ
+http://176.65.146.104:9981/stream/channelid/1137163091?profile=pass
+#EXTINF:-1 tvg-id="b49d9a0cffbf25448875824bcdac5820" tvg-chno="10600",TRT COCUK HD
+http://176.65.146.104:9981/stream/channelid/211459508?profile=pass
+#EXTINF:-1 tvg-id="e0899654484637581cb1a8358cbd0679" tvg-chno="10600",TRT COCUK HD
+http://176.65.146.104:9981/stream/channelid/1419151840?profile=pass
+#EXTINF:-1 tvg-id="ea39ad92b84291edf882909a18032f3a" tvg-chno="10601",TRT1 HD
+http://176.65.146.104:9981/stream/channelid/313342442?profile=pass
+#EXTINF:-1 tvg-id="729bbed0fb4f0fceff3afa11a6256173" tvg-chno="10601",TRT1 HD
+http://176.65.146.104:9981/stream/channelid/1354668914?profile=pass
+#EXTINF:-1 tvg-id="fed44703a18f25f39d6757210e61fb41" tvg-chno="10602",TRT HABER HD
+http://176.65.146.104:9981/stream/channelid/55039230?profile=pass
+#EXTINF:-1 tvg-id="cf81319fba733f7d603498cbe896b59e" tvg-chno="10603",TRT SPOR HD
+http://176.65.146.104:9981/stream/channelid/523338191?profile=pass
+#EXTINF:-1 tvg-id="9663de49280373f5f39cef6f2f0711dd" tvg-chno="10603",TRT SPOR HD
+http://176.65.146.104:9981/stream/channelid/1239311254?profile=pass
+#EXTINF:-1 tvg-id="454d7f51f62a8817e690b229e2c56979" tvg-chno="10604",TRT BELGESEL HD
+http://176.65.146.104:9981/stream/channelid/1367297349?profile=pass
+#EXTINF:-1 tvg-id="b95fc5fb2216d2f9f62f4fd254cd8eb3" tvg-chno="10604",TRT BELGESEL HD
+http://176.65.146.104:9981/stream/channelid/2076532665?profile=pass
+#EXTINF:-1 tvg-id="bba16ea4267df65cb14c6d5e04c85ee0" tvg-chno="10605",TRT WORLD HD
+http://176.65.146.104:9981/stream/channelid/611230139?profile=pass
+#EXTINF:-1 tvg-id="8e094a34bbae83dbf1a531aaeff6bd39" tvg-chno="10606",TRT TURK HD
+http://176.65.146.104:9981/stream/channelid/877267342?profile=pass
+#EXTINF:-1 tvg-id="54e1e15b6e479a782dfc418f065cff25" tvg-chno="10607",TRT World Radio
+http://176.65.146.104:9981/stream/channelid/1541529940?profile=pass
+#EXTINF:-1 tvg-id="fcd083e0b3139e6027c85dd15bb30829" tvg-chno="10608",TRT MUZIK HD
+http://176.65.146.104:9981/stream/channelid/1619251452?profile=pass
+#EXTINF:-1 tvg-id="a16bb5775b707e715ad582cfcc841b10" tvg-chno="10608",TRT MUZIK HD
+http://176.65.146.104:9981/stream/channelid/2008378273?profile=pass
+#EXTINF:-1 tvg-id="c15e6969de19c7874bf601162503187e" tvg-chno="10609",TRT KURDI HD
+http://176.65.146.104:9981/stream/channelid/1768513217?profile=pass
+#EXTINF:-1 tvg-id="3fc2258ff5c2f70168b240751aa1fe9a" tvg-chno="10630",TRT DIYANET COCUK
+http://176.65.146.104:9981/stream/channelid/254132799?profile=pass
+#EXTINF:-1 tvg-id="e29541a3ed0f399fc80733b5a0d07249" tvg-chno="10631",TEST TONE
+http://176.65.146.104:9981/stream/channelid/591500770?profile=pass
+#EXTINF:-1 tvg-id="288b46c4cbbf0d66dbf431e6e23df1c6" tvg-chno="10800",STAR TV
+http://176.65.146.104:9981/stream/channelid/1145473832?profile=pass
+#EXTINF:-1 tvg-id="68ad3313c627ec5685af1243f441460d" tvg-chno="10801",NTV
+http://176.65.146.104:9981/stream/channelid/322153832?profile=pass
+#EXTINF:-1 tvg-id="dbf3e32e7a177425c1fd2b40cca1933e" tvg-chno="10802",DMAX
+http://176.65.146.104:9981/stream/channelid/786691035?profile=pass
+#EXTINF:-1 tvg-id="3aa1e41e03bd8e325220219d8a2e4713" tvg-chno="10805",STAR TV HD
+http://176.65.146.104:9981/stream/channelid/518299962?profile=pass
+#EXTINF:-1 tvg-id="e9f8d072bdba845d97876334e59646fe" tvg-chno="10806",NTV HD
+http://176.65.146.104:9981/stream/channelid/1926297833?profile=pass
+#EXTINF:-1 tvg-id="336a4b3bf923545c885a895ffb3860ce" tvg-chno="10807",NTV RADYO
+http://176.65.146.104:9981/stream/channelid/994798131?profile=pass
+#EXTINF:-1 tvg-id="ba99a8aa7157a81b7adc02d7541f73ba" tvg-chno="10809",KRAL POP
+http://176.65.146.104:9981/stream/channelid/715692474?profile=pass
+#EXTINF:-1 tvg-id="51d67bcefe9ccf2c5fffe607cbfeed2d" tvg-chno="10810",KRAL FM
+http://176.65.146.104:9981/stream/channelid/1316738641?profile=pass
+#EXTINF:-1 tvg-id="01923cbfea2da38fbb4196cdde9cd6b0" tvg-chno="10815",DMAX HD
+http://176.65.146.104:9981/stream/channelid/1060934145?profile=pass
+#EXTINF:-1 tvg-id="697d601f4a31c0b22c1b1b5b178b8456" tvg-chno="10819",TLC HD
+http://176.65.146.104:9981/stream/channelid/526417257?profile=pass
+#EXTINF:-1 tvg-id="66c48387998e0a02b60a487d013dc16d" tvg-chno="10820",TLC
+http://176.65.146.104:9981/stream/channelid/126076006?profile=pass
+#EXTINF:-1 tvg-id="c0c2458a38f41983ad9bfb651244de9a" tvg-chno="10899",INTERCOMM
+http://176.65.146.104:9981/stream/channelid/172344000?profile=pass
+#EXTINF:-1 tvg-id="26f19dd831f430df26ee9172753f9960" tvg-chno="11000",SHOW HD
+http://176.65.146.104:9981/stream/channelid/1486745894?profile=pass
+#EXTINF:-1 tvg-id="d69fdac1a901b0c99f55d7c906a825bd" tvg-chno="11001",HABERTURK HD
+http://176.65.146.104:9981/stream/channelid/1104846806?profile=pass
+#EXTINF:-1 tvg-id="3e78b92775dd65bfb0289830faf00f1f" tvg-chno="11002",BLOOMBERGHT HD
+http://176.65.146.104:9981/stream/channelid/666466366?profile=pass
+#EXTINF:-1 tvg-id="198399b95250d5c292f81f3ec712f127" tvg-chno="11003",SHOW MAX HD
+http://176.65.146.104:9981/stream/channelid/966361881?profile=pass
+#EXTINF:-1 tvg-id="bf90574677c069623c30c5777436e46b" tvg-chno="12700",NOW HD
+http://176.65.146.104:9981/stream/channelid/1180143807?profile=pass
+#EXTINF:-1 tvg-id="eabc0e601e9feceef00383c17c5f9f0a" tvg-chno="13105",WILD HD
+http://176.65.146.104:9981/stream/channelid/1611578602?profile=pass
+#EXTINF:-1 tvg-id="1f7ce8612c410a3143e6799913f0a9d8" tvg-chno="13106",NAT GEO HD
+http://176.65.146.104:9981/stream/channelid/1642626079?profile=pass
+#EXTINF:-1 tvg-id="1d99d13e1b4e6d563837e22ce387df54" tvg-chno="13107",FX HD
+http://176.65.146.104:9981/stream/channelid/1053923613?profile=pass
+#EXTINF:-1 tvg-id="097ece33402f741734f9eb0a88cd4e71" tvg-chno="13108",DISNEY JUNIOR HD
+http://176.65.146.104:9981/stream/channelid/869170697?profile=pass
+#EXTINF:-1 tvg-id="87be62fed1d8b6c62070c4a9de69fb95" tvg-chno="14152",IRDETO-T
+http://176.65.146.104:9981/stream/channelid/2120400519?profile=pass
+#EXTINF:-1 tvg-id="b8f2ad68bded1dbd1ef67a1bff1c80c0" tvg-chno="14162",BLOOMBERG
+http://176.65.146.104:9981/stream/channelid/1756230328?profile=pass
+#EXTINF:-1 tvg-id="2f30d2502630a3ad9abcf87525006cb9" tvg-chno="14165",CNN INT HD
+http://176.65.146.104:9981/stream/channelid/1355952175?profile=pass
+#EXTINF:-1 tvg-id="d01ba69ea5cd7ea23e91cb4635a25100" tvg-chno="14166",FASHION TV HD
+http://176.65.146.104:9981/stream/channelid/514202576?profile=pass
+#EXTINF:-1 tvg-id="e79f42248e2fa200031dcadfe488fed5" tvg-chno="14167",MEZZO HD
+http://176.65.146.104:9981/stream/channelid/608346087?profile=pass
+#EXTINF:-1 tvg-id="d225f2fe583cdc19511c0a06f6e56d05" tvg-chno="14169",TRT SPOR HD
+http://176.65.146.104:9981/stream/channelid/2129798610?profile=pass
+#EXTINF:-1 tvg-id="54ac2e3be5de8269b18232aaeb4f5259" tvg-chno="14600",SUN RTV
+http://176.65.146.104:9981/stream/channelid/992914516?profile=pass
+#EXTINF:-1 tvg-id="a058ac69c736667ae7fce3aae7bbde0d" tvg-chno="14601",KANAL V
+http://176.65.146.104:9981/stream/channelid/1772902560?profile=pass
+#EXTINF:-1 tvg-id="c89c708f28b78b09bc5caece539c719f" tvg-chno="14603",POWERTURK TV
+http://176.65.146.104:9981/stream/channelid/259038408?profile=pass
+#EXTINF:-1 tvg-id="6033ed3d927e82af18063410c5401ab1" tvg-chno="14606",KANAL 26
+http://176.65.146.104:9981/stream/channelid/1038955360?profile=pass
+#EXTINF:-1 tvg-id="fccfa99f0756c22c7295781e2cffbe0b" tvg-chno="14607",GRT
+http://176.65.146.104:9981/stream/channelid/531222524?profile=pass
+#EXTINF:-1 tvg-id="f8461df682b47821c1e172379877fb41" tvg-chno="14608",AKSU TV
+http://176.65.146.104:9981/stream/channelid/1981630200?profile=pass
+#EXTINF:-1 tvg-id="8300c4730ae93b689f8c6bd07e9a8b8c" tvg-chno="14610",ES TV
+http://176.65.146.104:9981/stream/channelid/1942225027?profile=pass
+#EXTINF:-1 tvg-id="ebc43986dd54596370c469650a81de8d" tvg-chno="14612",ER TV
+http://176.65.146.104:9981/stream/channelid/104449259?profile=pass
+#EXTINF:-1 tvg-id="f545bbe50528386284af1f468a4d2d23" tvg-chno="14613",MERCAN TV
+http://176.65.146.104:9981/stream/channelid/1706771957?profile=pass
+#EXTINF:-1 tvg-id="cf4564b26cb6a259b3992344dd683fd0" tvg-chno="14614",KANAL FIRAT
+http://176.65.146.104:9981/stream/channelid/845432271?profile=pass
+#EXTINF:-1 tvg-id="a296e6ae68889c45580b942f3ed7c392" tvg-chno="14615",BRTV ANADOLU
+http://176.65.146.104:9981/stream/channelid/786863778?profile=pass
+#EXTINF:-1 tvg-id="21bf6e83aae9b18299111d6317a8b4bb" tvg-chno="14617",TV 41
+http://176.65.146.104:9981/stream/channelid/57589537?profile=pass
+#EXTINF:-1 tvg-id="36ab96cd15d0efd404ac87f2d4b11b70" tvg-chno="14618",MK TV
+http://176.65.146.104:9981/stream/channelid/1301719862?profile=pass
+#EXTINF:-1 tvg-id="32c3b690fbaa9c817ea8ba39084ab239" tvg-chno="14619",CAN TEMPO TV
+http://176.65.146.104:9981/stream/channelid/280412978?profile=pass
+#EXTINF:-1 tvg-id="aa69825a069e754da68fc336acf182a2" tvg-chno="14621",KANAL 23
+http://176.65.146.104:9981/stream/channelid/1518496170?profile=pass
+#EXTINF:-1 tvg-id="0aab2afed6ab41e8b09bffa5b984df30" tvg-chno="14622",KANAL 15
+http://176.65.146.104:9981/stream/channelid/2116725514?profile=pass
+#EXTINF:-1 tvg-id="b4fd00de1c450b3b5ad59a77f0d044db" tvg-chno="14623",POWER FM
+http://176.65.146.104:9981/stream/channelid/1577123252?profile=pass
+#EXTINF:-1 tvg-id="16dffc9d9fc50030288b70b62fa91254" tvg-chno="14624",POWERTURK FM
+http://176.65.146.104:9981/stream/channelid/503111446?profile=pass
+#EXTINF:-1 tvg-id="fd9fb4118718dcb5228f2af2b6ac40ef" tvg-chno="14626",FENOMEN TURK
+http://176.65.146.104:9981/stream/channelid/297050109?profile=pass
+#EXTINF:-1 tvg-id="fd738f0cce9bafa28724ec8d8477d254" tvg-chno="14628",PRD 2
+http://176.65.146.104:9981/stream/channelid/210727933?profile=pass
+#EXTINF:-1 tvg-id="9c75c148dceb190c854768a2f6d9c781" tvg-chno="14630",PRD 4
+http://176.65.146.104:9981/stream/channelid/1220638108?profile=pass
+#EXTINF:-1 tvg-id="1811d8153ca7868aa803645d1817f108" tvg-chno="14631",SEYR FM
+http://176.65.146.104:9981/stream/channelid/366481688?profile=pass
+#EXTINF:-1 tvg-id="4e3d4317cf6e381b5cf825ab5497a92e" tvg-chno="14634",SAT7TURK
+http://176.65.146.104:9981/stream/channelid/390282574?profile=pass
+#EXTINF:-1 tvg-id="a4b7546924775c873e4f82fa181f644d" tvg-chno="14636",MALATYA VUSLAT TV
+http://176.65.146.104:9981/stream/channelid/1767159716?profile=pass
+#EXTINF:-1 tvg-id="ea23c111fc00b8cc5373f5f3e608d0a6" tvg-chno="14640",íKRA  TV
+http://176.65.146.104:9981/stream/channelid/297870314?profile=pass
+#EXTINF:-1 tvg-id="11fb09ffbabb64c0596e68e483779cfd" tvg-chno="14642",KANAL 58
+http://176.65.146.104:9981/stream/channelid/2131360529?profile=pass
+#EXTINF:-1 tvg-id="76abce89917f5179fbeeff5e40249bf2" tvg-chno="14645",KANAL 12
+http://176.65.146.104:9981/stream/channelid/164539254?profile=pass
+#EXTINF:-1 tvg-id="84f6686496891ca595fcd31bc8d15d82" tvg-chno="14647",KAFA RADYO
+http://176.65.146.104:9981/stream/channelid/1684600452?profile=pass
+#EXTINF:-1 tvg-id="7230351842309981d163b7f583e15fc2" tvg-chno="14648",PRD 1
+http://176.65.146.104:9981/stream/channelid/406138994?profile=pass
+#EXTINF:-1 tvg-id="40f73174030862e15f9a18ca2e61a4e5" tvg-chno="14800",TİVİBU TANITIM HD
+http://176.65.146.104:9981/stream/channelid/1949431616?profile=pass
+#EXTINF:-1 tvg-id="e517630f3accfc4d2ece87bf2771bc65" tvg-chno="14801",TİVİBU SPOR HD
+http://176.65.146.104:9981/stream/channelid/258152421?profile=pass
+#EXTINF:-1 tvg-id="b83bf1289a633f66b8e16af917de866b" tvg-chno="14804",SİNEMA AKSİYON
+http://176.65.146.104:9981/stream/channelid/686898104?profile=pass
+#EXTINF:-1 tvg-id="9c6cdf81388b3c8c96ea620f5ec29e48" tvg-chno="14805",HABİTAT TV HD
+http://176.65.146.104:9981/stream/channelid/31419548?profile=pass
+#EXTINF:-1 tvg-id="993cfdabb3eaad60ba0db49c9b51551e" tvg-chno="14806",SİNEMA TV
+http://176.65.146.104:9981/stream/channelid/738016409?profile=pass
+#EXTINF:-1 tvg-id="afbb3ad8ca4237c287462c4b26140972" tvg-chno="14807",SİNEMA 2
+http://176.65.146.104:9981/stream/channelid/1480244143?profile=pass
+#EXTINF:-1 tvg-id="c8f1d9a6a9791f33c3eb999911b37cef" tvg-chno="14808",TİVİBU SPOR HD
+http://176.65.146.104:9981/stream/channelid/651817416?profile=pass
+#EXTINF:-1 tvg-id="2541708505f307d783b51920f9b7d845" tvg-chno="14810",S SPORT
+http://176.65.146.104:9981/stream/channelid/91242789?profile=pass
+#EXTINF:-1 tvg-id="968c3b5c4b1b51e157bd1ee40253b46a" tvg-chno="14814",NICKTOONS
+http://176.65.146.104:9981/stream/channelid/1547406486?profile=pass
+#EXTINF:-1 tvg-id="1b70beebebea67062c10b91e84297bd8" tvg-chno="15101",FIGHT NETWORK HD
+http://176.65.146.104:9981/stream/channelid/1807642651?profile=pass
+#EXTINF:-1 tvg-id="d0662c57fc4d48cace204d56fd3ca953" tvg-chno="15102",EPIC DRAMA
+http://176.65.146.104:9981/stream/channelid/1462527696?profile=pass
+#EXTINF:-1 tvg-id="54d9c7954313ac05adc817b9714dcecb" tvg-chno="15103",TİVİBU SPOR 4 HD
+http://176.65.146.104:9981/stream/channelid/365418836?profile=pass
+#EXTINF:-1 tvg-id="bf86ff8c9e128cb2dc09cfcc4fa4ac96" tvg-chno="15104",W-SPORT HD
+http://176.65.146.104:9981/stream/channelid/218072767?profile=pass
+#EXTINF:-1 tvg-id="9266f09931e53b5fcc05bdbefb25e89c" tvg-chno="15128",TİVİBU SPOR 4 HD TİCARİ
+http://176.65.146.104:9981/stream/channelid/435185298?profile=pass
+#EXTINF:-1 tvg-id="18789212748fd35ba4e8566143a17a07" tvg-chno="15129",SİNEMA YERLİ 2
+http://176.65.146.104:9981/stream/channelid/311588888?profile=pass
+#EXTINF:-1 tvg-id="b9e195cbab601b21cf721b191e697ce5" tvg-chno="15131",TİVİBU SPOR 3 HD
+http://176.65.146.104:9981/stream/channelid/1268113849?profile=pass
+#EXTINF:-1 tvg-id="f521b45cd150ba056c6d73e5862dde56" tvg-chno="15132",TİVİBU SPOR 3 HD TİCARİ
+http://176.65.146.104:9981/stream/channelid/1555309045?profile=pass
+#EXTINF:-1 tvg-id="3106bded1e2b8464849520f869e5c79e" tvg-chno="15134",MOONBUG
+http://176.65.146.104:9981/stream/channelid/1841104433?profile=pass
+#EXTINF:-1 tvg-id="cc7ff2f78045b7047f57ca40ad3c321e" tvg-chno="15135",FX HD
+http://176.65.146.104:9981/stream/channelid/2012381132?profile=pass
+#EXTINF:-1 tvg-id="d3e1e6fdbc478a287150569aedc53b27" tvg-chno="15300",TV8 HD
+http://176.65.146.104:9981/stream/channelid/2112283091?profile=pass
+#EXTINF:-1 tvg-id="aa75e02380990c22fee9ff0420ec0be4" tvg-chno="15301",TV8 5 HD
+http://176.65.146.104:9981/stream/channelid/601912746?profile=pass
+#EXTINF:-1 tvg-id="60495fc28d994bd4f525230831891b7c" tvg-chno="16004",BBC FIRST HD
+http://176.65.146.104:9981/stream/channelid/1113540960?profile=pass
+#EXTINF:-1 tvg-id="16fb70dd36166184868b4dd0b7f30b59" tvg-chno="16005",SİNEMA AKSİYON 2
+http://176.65.146.104:9981/stream/channelid/1567685398?profile=pass
+#EXTINF:-1 tvg-id="0cf2993eee4146ccb0c0700887940653" tvg-chno="16007",SİNEMA AİLE
+http://176.65.146.104:9981/stream/channelid/1050276364?profile=pass
+#EXTINF:-1 tvg-id="c3a81d4cbc316aae8fa8d5945d707710" tvg-chno="16008",SİNEMA AİLE 2
+http://176.65.146.104:9981/stream/channelid/1277012163?profile=pass
+#EXTINF:-1 tvg-id="a5b47482d863bb6166eaddf0fd388c64" tvg-chno="16011",SİNEMA KOMEDİ
+http://176.65.146.104:9981/stream/channelid/41202853?profile=pass
+#EXTINF:-1 tvg-id="3cca12513af94af2da29f95415694600" tvg-chno="16012",SİNEMA KOMEDİ 2
+http://176.65.146.104:9981/stream/channelid/1360185916?profile=pass
+#EXTINF:-1 tvg-id="05e8f3f514a9ab23b00a47386530d0a2" tvg-chno="16013",SİNEMA 1001
+http://176.65.146.104:9981/stream/channelid/1978918917?profile=pass
+#EXTINF:-1 tvg-id="23174a8af4a56b376b844e44437f1996" tvg-chno="16014",SİNEMA 1002
+http://176.65.146.104:9981/stream/channelid/172627747?profile=pass
+#EXTINF:-1 tvg-id="93d0b89a525c69e2835c116a7ad92021" tvg-chno="16015",SİNEMA YERLİ
+http://176.65.146.104:9981/stream/channelid/448319635?profile=pass
+#EXTINF:-1 tvg-id="be3cd87624095019f77d057e27208965" tvg-chno="16016",DISNEY JUNIOR
+http://176.65.146.104:9981/stream/channelid/1993882814?profile=pass
+#EXTINF:-1 tvg-id="40047f4a9eb17e332fd1f97942670e69" tvg-chno="16300",TRT 4K
+http://176.65.146.104:9981/stream/channelid/1249838144?profile=pass
+#EXTINF:-1 tvg-id="2b4755034703e86bc5a8d9269c441c03" tvg-chno="16400",A NEWS HD
+http://176.65.146.104:9981/stream/channelid/55920427?profile=pass
+#EXTINF:-1 tvg-id="22c6f73767248ecd120802e50c5b4151" tvg-chno="16401",A PARA HD
+http://176.65.146.104:9981/stream/channelid/938984994?profile=pass
+#EXTINF:-1 tvg-id="cc7ad9ce69e882bc219cdd35d4ded066" tvg-chno="16402",A2 HD
+http://176.65.146.104:9981/stream/channelid/1322875596?profile=pass
+#EXTINF:-1 tvg-id="a78677586942894bcf9ca9cf7b2c3f8e" tvg-chno="16403",VAV TV
+http://176.65.146.104:9981/stream/channelid/1484228263?profile=pass
+#EXTINF:-1 tvg-id="62878b9a3b8185dbd41d8468972d79ed" tvg-chno="16900",YABAN TV HD
+http://176.65.146.104:9981/stream/channelid/445351778?profile=pass
+#EXTINF:-1 tvg-id="bde8a81b6feb7ad56096f4fc427d7332" tvg-chno="16901",CGTN DOCUMENTARY HD
+http://176.65.146.104:9981/stream/channelid/464054461?profile=pass
+#EXTINF:-1 tvg-id="43c0b7f4e54aa9e585ed8e504bff9c35" tvg-chno="16903",DA VINCI HD
+http://176.65.146.104:9981/stream/channelid/1958199363?profile=pass
+#EXTINF:-1 tvg-id="94ff3bfade5e99daf92ae594cb208ddf" tvg-chno="16910",DIGITURK 4K
+http://176.65.146.104:9981/stream/channelid/2050752404?profile=pass
+#EXTINF:-1 tvg-id="d98488c9c95e05752f9e3ff85a064f8e" tvg-chno="16914",AL JAZEERA INTERNATIONAL HD
+http://176.65.146.104:9981/stream/channelid/1233683673?profile=pass
+#EXTINF:-1 tvg-id="880e868df2acc99bc61b494e99710012" tvg-chno="16915",FB TV HD
+http://176.65.146.104:9981/stream/channelid/226889352?profile=pass
+#EXTINF:-1 tvg-id="92eab8c21ac982509db105a24e22e9c8" tvg-chno="16951",TRT 1 HD
+http://176.65.146.104:9981/stream/channelid/1119414930?profile=pass
+#EXTINF:-1 tvg-id="430cecef78d96b4c33961589c2bbaba0" tvg-chno="16952",AL JAZEERA CHANNEL
+http://176.65.146.104:9981/stream/channelid/1877740611?profile=pass
+#EXTINF:-1 tvg-id="dd43fb0364bfae7c0c8240ed3e71afdf" tvg-chno="50100",HALK TV
+http://176.65.146.104:9981/stream/channelid/66798557?profile=pass
+#EXTINF:-1 tvg-id="aabefbfc6e3c318cfa7b81b514c5de03" tvg-chno="50101",BRT 3
+http://176.65.146.104:9981/stream/channelid/2096873130?profile=pass
+#EXTINF:-1 tvg-id="a9c958c8d316bbd3d3acbf5bfc66a91f" tvg-chno="50110",GONCA TV
+http://176.65.146.104:9981/stream/channelid/1213778345?profile=pass
+#EXTINF:-1 tvg-id="778aa6fe3c3cb5d5bc0a2cac860a2bdd" tvg-chno="50111",ALIKHBARIYA TV
+http://176.65.146.104:9981/stream/channelid/2124843639?profile=pass
+#EXTINF:-1 tvg-id="12b6d6908d07327a96797da2dc15dfa9" tvg-chno="50112",YILDIZ EN
+http://176.65.146.104:9981/stream/channelid/282506770?profile=pass
+#EXTINF:-1 tvg-id="0802873dd7dda7fbcfe0e7b7e579eff0" tvg-chno="50113",AL HADATH NEWS CHANNEL
+http://176.65.146.104:9981/stream/channelid/1032258056?profile=pass
+#EXTINF:-1 tvg-id="191e89135280f3f8bacce6f6f530035e" tvg-chno="50119",BAYRAK FM
+http://176.65.146.104:9981/stream/channelid/327753241?profile=pass
+#EXTINF:-1 tvg-id="65dff049e7018f62a8174e1fc3cd1ed4" tvg-chno="50551",KABLO INFO HD
+http://176.65.146.104:9981/stream/channelid/1240522597?profile=pass
+#EXTINF:-1 tvg-id="6060214cad96fb12088d164bf3f65800" tvg-chno="50552",TARIM ORMAN EKRANI HD
+http://176.65.146.104:9981/stream/channelid/1277255776?profile=pass
+#EXTINF:-1 tvg-id="fefb6a99b1aee9b46cd5bf8b2d40f773" tvg-chno="50554",SEMERKAND HD
+http://176.65.146.104:9981/stream/channelid/426441726?profile=pass
+#EXTINF:-1 tvg-id="476cab35bb35c0e70b3ad610adeb1ff2" tvg-chno="50555",SEMERKAND WAY
+http://176.65.146.104:9981/stream/channelid/900426823?profile=pass
+#EXTINF:-1 tvg-id="4fa7454fd589fc336e5477f4161c8b6e" tvg-chno="50556",AS
+http://176.65.146.104:9981/stream/channelid/1329964879?profile=pass
+#EXTINF:-1 tvg-id="5c31909af4abd7ca9a3b70d83240b510" tvg-chno="50557",AL QURAN AL KAREEM TV
+http://176.65.146.104:9981/stream/channelid/445657436?profile=pass
+#EXTINF:-1 tvg-id="63d9a1ecd25c69320cdc41b20cc97d50" tvg-chno="50558",AL SUNNAH AL NABAWIYAH
+http://176.65.146.104:9981/stream/channelid/1822546275?profile=pass
+#EXTINF:-1 tvg-id="868515c40b2267a9569731ba9512f898" tvg-chno="50562",WITNESS EYE
+http://176.65.146.104:9981/stream/channelid/1142261126?profile=pass
+#EXTINF:-1 tvg-id="f8c4a1100ed193c83528e7c3a95c1b89" tvg-chno="50563",TYT TURK
+http://176.65.146.104:9981/stream/channelid/279037176?profile=pass
+#EXTINF:-1 tvg-id="8c3b129ed7c955833ff456b64c328147" tvg-chno="50564",CEM
+http://176.65.146.104:9981/stream/channelid/504511372?profile=pass
+#EXTINF:-1 tvg-id="b36d1ee480ae0fc396925db6bd8093dd" tvg-chno="50565",BI KANAL
+http://176.65.146.104:9981/stream/channelid/1679715763?profile=pass
+#EXTINF:-1 tvg-id="90245c2d629273f7fee2a18d83f1754e" tvg-chno="50700",BRT 1 HD
+http://176.65.146.104:9981/stream/channelid/761013392?profile=pass
+#EXTINF:-1 tvg-id="ccfb31a6b6d993bb0e31d3d7dba7cf6a" tvg-chno="50701",BRT 2 HD
+http://176.65.146.104:9981/stream/channelid/640809932?profile=pass
+#EXTINF:-1 tvg-id="b8e1d2db6b3ef9ce1465595a3fe1e070" tvg-chno="50702",TV 2020
+http://176.65.146.104:9981/stream/channelid/1540547000?profile=pass
+#EXTINF:-1 tvg-id="5a4bdd38603ff06a1a6e84f6455296b8" tvg-chno="50703",KANAL T
+http://176.65.146.104:9981/stream/channelid/954026842?profile=pass
+#EXTINF:-1 tvg-id="add766c29f0723cf6644a15e7b83efb2" tvg-chno="50704",ADA TV
+http://176.65.146.104:9981/stream/channelid/1114036141?profile=pass
+#EXTINF:-1 tvg-id="b8c7341c7e67f5051464c34566c0f7b2" tvg-chno="50740",DIYALOG FM
+http://176.65.146.104:9981/stream/channelid/473221048?profile=pass
+#EXTINF:-1 tvg-id="207cc352baf1b74bc4c7918600d0ff13" tvg-chno="50800",KADIRGA TV
+http://176.65.146.104:9981/stream/channelid/1388543008?profile=pass
+#EXTINF:-1 tvg-id="6a89fd926a97c6bcb6d8b55551656577" tvg-chno="50803",KANAL 7 AVRUPA HD
+http://176.65.146.104:9981/stream/channelid/318605674?profile=pass
+#EXTINF:-1 tvg-id="60eb32294bd2d4b4ebe147d7b7618f73" tvg-chno="50804",ZAROK TV
+http://176.65.146.104:9981/stream/channelid/691202912?profile=pass
+#EXTINF:-1 tvg-id="be0cc9537acfcc5715b6b062d8181a87" tvg-chno="50807",MELTEM TV
+http://176.65.146.104:9981/stream/channelid/1405684926?profile=pass
+#EXTINF:-1 tvg-id="61664358df4484d3608aeba4302ecfcb" tvg-chno="50809",EDESSA TV
+http://176.65.146.104:9981/stream/channelid/1480812129?profile=pass
+#EXTINF:-1 tvg-id="7bfc5795d024f449d394b3fc51a1d2a6" tvg-chno="50810",KANAL URFA
+http://176.65.146.104:9981/stream/channelid/358087803?profile=pass
+#EXTINF:-1 tvg-id="56f4813e92ca466138d0407374ecbf1c" tvg-chno="50811",GUNEYDOGU TV
+http://176.65.146.104:9981/stream/channelid/1048704086?profile=pass
+#EXTINF:-1 tvg-id="0a9e8e7e12726cac677979775eba0c3f" tvg-chno="50813",LINE TV
+http://176.65.146.104:9981/stream/channelid/2123275786?profile=pass
+#EXTINF:-1 tvg-id="a3147de09ed7701e030d22abe0fca3c0" tvg-chno="50818",REHBER TV
+http://176.65.146.104:9981/stream/channelid/1618810019?profile=pass
+#EXTINF:-1 tvg-id="c3233c625d57a26cbc5dabc9c6477753" tvg-chno="50820",CAY TV
+http://176.65.146.104:9981/stream/channelid/1648108483?profile=pass
+#EXTINF:-1 tvg-id="8ccae0879e3ac246938ad04fbcdda940" tvg-chno="50822",DOST TV
+http://176.65.146.104:9981/stream/channelid/132172428?profile=pass
+#EXTINF:-1 tvg-id="0d6da91689e708802eff308220bdbe57" tvg-chno="50823",TH TURKHABER
+http://176.65.146.104:9981/stream/channelid/380202253?profile=pass
+#EXTINF:-1 tvg-id="1fddaf3f130e569ca78126c9504ca341" tvg-chno="50826",FM TV
+http://176.65.146.104:9981/stream/channelid/1068490015?profile=pass
+#EXTINF:-1 tvg-id="ba6907ee6e532d45560aca1a1c5f6b34" tvg-chno="50827",LALEGUL TV
+http://176.65.146.104:9981/stream/channelid/1845979578?profile=pass
+#EXTINF:-1 tvg-id="0a9abb79326cd4ab198e55228899a0d8" tvg-chno="50829",HRT TV
+http://176.65.146.104:9981/stream/channelid/2042337802?profile=pass
+#EXTINF:-1 tvg-id="fcfb70e434d6ad7812595c7deba29158" tvg-chno="50831",GRT TV
+http://176.65.146.104:9981/stream/channelid/1685126140?profile=pass
+#EXTINF:-1 tvg-id="ab8ee196935268cf3616220d9b509821" tvg-chno="50832",ULUSAL 1 TV
+http://176.65.146.104:9981/stream/channelid/383880875?profile=pass
+#EXTINF:-1 tvg-id="11aafe7eec8562b0e463db4b0489f878" tvg-chno="50833",KOZA TV
+http://176.65.146.104:9981/stream/channelid/2130618897?profile=pass
+#EXTINF:-1 tvg-id="b7aa0a7d899ddd07c3d98bf582f339c0" tvg-chno="50834",K KARDELEN TV
+http://176.65.146.104:9981/stream/channelid/2097851063?profile=pass
+#EXTINF:-1 tvg-id="f85ab7392cbacd389c2eeb7450c5a0a9" tvg-chno="50835",HALK TV HD
+http://176.65.146.104:9981/stream/channelid/968317688?profile=pass
+#EXTINF:-1 tvg-id="7aee1e916015d6ea8b1ceabb3af8f975" tvg-chno="50840",CAGRI FM
+http://176.65.146.104:9981/stream/channelid/287239802?profile=pass
+#EXTINF:-1 tvg-id="4d080c2cd8aabe202e452a6d6dcdf239" tvg-chno="50843",LALEGUL FM
+http://176.65.146.104:9981/stream/channelid/738986061?profile=pass
+#EXTINF:-1 tvg-id="2943dd441169f966d07d3e4b04d1750d" tvg-chno="51200",ANADOLUM
+http://176.65.146.104:9981/stream/channelid/1155351337?profile=pass
+#EXTINF:-1 tvg-id="d96fc43acfe09b732c070868021d2db0" tvg-chno="51201",BEYAZ TV HD
+http://176.65.146.104:9981/stream/channelid/985952217?profile=pass
+#EXTINF:-1 tvg-id="67221d5699b26982dddbd77b5c977d06" tvg-chno="51202",TGRT HABER HD
+http://176.65.146.104:9981/stream/channelid/1444749927?profile=pass
+#EXTINF:-1 tvg-id="b2e1ad5734389f4996581c6363ea4a81" tvg-chno="51203",DIYANET TV HD
+http://176.65.146.104:9981/stream/channelid/1471013298?profile=pass
+#EXTINF:-1 tvg-id="3ade1f11fd56282f38935fd53ab97132" tvg-chno="51204",TGRT BELGESEL HD
+http://176.65.146.104:9981/stream/channelid/287301178?profile=pass
+#EXTINF:-1 tvg-id="585c99fc8a0f5e9111a9b1e11d58b59f" tvg-chno="51207",HABER GLOBAL
+http://176.65.146.104:9981/stream/channelid/2090425432?profile=pass
+#EXTINF:-1 tvg-id="0c18c138266f1469d3a9cd73e9fbae29" tvg-chno="51211",POLIS RADYOSU
+http://176.65.146.104:9981/stream/channelid/952178700?profile=pass
+#EXTINF:-1 tvg-id="21e532f5a20a2ca8a56922ea5b894d6f" tvg-chno="51214",KUR AN RADYO
+http://176.65.146.104:9981/stream/channelid/1966269729?profile=pass
+#EXTINF:-1 tvg-id="e8bf6b7a211d917905313ac84616df45" tvg-chno="51216",RISALET RADYO
+http://176.65.146.104:9981/stream/channelid/2053881832?profile=pass
+#EXTINF:-1 tvg-id="022f8a8eb9e0abd2cff394d0fcfb82db" tvg-chno="51217",KUPE FM
+http://176.65.146.104:9981/stream/channelid/243937026?profile=pass
+#EXTINF:-1 tvg-id="f33e37ee22e4240d0eb561c522938cc7" tvg-chno="51222",BEST FM
+http://176.65.146.104:9981/stream/channelid/1849114355?profile=pass
+#EXTINF:-1 tvg-id="586021bfb7b79e5fa32f1a91dbd4886c" tvg-chno="51223",KARADENIZ FM
+http://176.65.146.104:9981/stream/channelid/1059151960?profile=pass
+#EXTINF:-1 tvg-id="2848bc8abe78e5edce7ba38feb36c3ea" tvg-chno="51224",STOON TV
+http://176.65.146.104:9981/stream/channelid/180111400?profile=pass
+#EXTINF:-1 tvg-id="4261cf8edbd25160cf78065bda01d5f4" tvg-chno="51225",BAYRAM FM
+http://176.65.146.104:9981/stream/channelid/248471874?profile=pass
+#EXTINF:-1 tvg-id="aa9c7e7d7baf9592d208d16cff83c662" tvg-chno="51226",RD 2000 FM
+http://176.65.146.104:9981/stream/channelid/2105449642?profile=pass
+#EXTINF:-1 tvg-id="e25de115e502d0b99fe90b4105865380" tvg-chno="51227",TGRT FM
+http://176.65.146.104:9981/stream/channelid/367091170?profile=pass
+#EXTINF:-1 tvg-id="23fdcf859e522cb8b4f7a25827306236" tvg-chno="51300",KANAL B
+http://176.65.146.104:9981/stream/channelid/97516835?profile=pass
+#EXTINF:-1 tvg-id="9fe9adb83a1cc600be3e49217052361c" tvg-chno="51302",TRT EBA
+http://176.65.146.104:9981/stream/channelid/950921631?profile=pass
+#EXTINF:-1 tvg-id="242328f7d0121165d7b4d63b9b4d517e" tvg-chno="51304",TGRT EU HD
+http://176.65.146.104:9981/stream/channelid/1999119140?profile=pass
+#EXTINF:-1 tvg-id="96b36fc30ad61c51313a906dcd760a94" tvg-chno="51305",TURKSAT TANITIM HD
+http://176.65.146.104:9981/stream/channelid/1131393942?profile=pass
+#EXTINF:-1 tvg-id="7791616871723e97c3f4947695d8f2a7" tvg-chno="51308",TGRT HABER SD
+http://176.65.146.104:9981/stream/channelid/1751224695?profile=pass
+#EXTINF:-1 tvg-id="4ca1404161b9f31edef79b4b5da21388" tvg-chno="51311",EUROSTAR
+http://176.65.146.104:9981/stream/channelid/1094754636?profile=pass
+#EXTINF:-1 tvg-id="e9721610b1ffb9b5b897d5f5afd59fd5" tvg-chno="51312",KRT TV HD
+http://176.65.146.104:9981/stream/channelid/269906665?profile=pass
+#EXTINF:-1 tvg-id="16942c72dc754f33a4ec506eddf53655" tvg-chno="51313",FLASH HABER HD
+http://176.65.146.104:9981/stream/channelid/1915524118?profile=pass
+#EXTINF:-1 tvg-id="8d948639698ffa168bef69b62b8175bb" tvg-chno="51320",TINT
+http://176.65.146.104:9981/stream/channelid/965121165?profile=pass
+#EXTINF:-1 tvg-id="f26797a51a81eb4c00cab0dd5bbc413e" tvg-chno="51412",DISCOVERY CHANNEL HD
+http://176.65.146.104:9981/stream/channelid/630679538?profile=pass
+#EXTINF:-1 tvg-id="7ad366d3e87502d9e33d11b7e2a46ff7" tvg-chno="51420",beIN SPORTS HABER
+http://176.65.146.104:9981/stream/channelid/1399247738?profile=pass
+#EXTINF:-1 tvg-id="69b03cbb85263395abe5d49d1ee3d6ee" tvg-chno="51422",BABY TV
+http://176.65.146.104:9981/stream/channelid/993833065?profile=pass
+#EXTINF:-1 tvg-id="08ad07fb44bdbf35bc486351c8bd11a5" tvg-chno="51423",beIN SPORTS HABER
+http://176.65.146.104:9981/stream/channelid/2064100616?profile=pass
+#EXTINF:-1 tvg-id="b202b2e12b1050634acb2eae1a2931bc" tvg-chno="51424",EKOL SPORTS
+http://176.65.146.104:9981/stream/channelid/1639056050?profile=pass
+#EXTINF:-1 tvg-id="e99fdbaf79b4f42cf4e964bcf67036ba" tvg-chno="51620",TURKSAT TANITIM HD
+http://176.65.146.104:9981/stream/channelid/802922473?profile=pass
+#EXTINF:-1 tvg-id="8ca0df57c310d90e3b722367646552e1" tvg-chno="51622",KUDUS TV
+http://176.65.146.104:9981/stream/channelid/1474273420?profile=pass
+#EXTINF:-1 tvg-id="52f474e070c049e4688286156c34c9c3" tvg-chno="51624",KANAL AVRUPA
+http://176.65.146.104:9981/stream/channelid/1618277458?profile=pass
+#EXTINF:-1 tvg-id="696a92f2c85ffb078e6d4ae96b4762fd" tvg-chno="51627",KANAL 33
+http://176.65.146.104:9981/stream/channelid/1922198121?profile=pass
+#EXTINF:-1 tvg-id="68e35912f27e2047c76d5838d2e7bc3b" tvg-chno="51629",NR1 TURK TV
+http://176.65.146.104:9981/stream/channelid/307880808?profile=pass
+#EXTINF:-1 tvg-id="f93c9450c0f1a37dc89ee61f03617c83" tvg-chno="51632",TV 100 HD
+http://176.65.146.104:9981/stream/channelid/1351892217?profile=pass
+#EXTINF:-1 tvg-id="53e4b20f9b4932481d788ff58f25db0c" tvg-chno="51633",TV5
+http://176.65.146.104:9981/stream/channelid/263382099?profile=pass
+#EXTINF:-1 tvg-id="b6e2e979dd248eaa1c78668aae0591eb" tvg-chno="51635",FB TV
+http://176.65.146.104:9981/stream/channelid/2045371062?profile=pass
+#EXTINF:-1 tvg-id="68a6db2b853619c262456bf2cd3a086c" tvg-chno="51651",LUYS TV
+http://176.65.146.104:9981/stream/channelid/735815272?profile=pass
+#EXTINF:-1 tvg-id="0927110acac230b7a0d2231153a872a5" tvg-chno="51660",NR1 TURK FM
+http://176.65.146.104:9981/stream/channelid/168896265?profile=pass
+#EXTINF:-1 tvg-id="6e93a0b1e1325292991e53ec83f745fc" tvg-chno="51661",NR1 FM
+http://176.65.146.104:9981/stream/channelid/832607086?profile=pass
+#EXTINF:-1 tvg-id="690dc24133d37ae72965298bf1b411f1" tvg-chno="51664",NR1 FM.
+http://176.65.146.104:9981/stream/channelid/1103236457?profile=pass
+#EXTINF:-1 tvg-id="0d5289ad3dc2e5fce173bef60a801ce8" tvg-chno="51800",AKIT TV HD
+http://176.65.146.104:9981/stream/channelid/763974157?profile=pass
+#EXTINF:-1 tvg-id="fdc61718af03caa3b9f71b061e16abed" tvg-chno="51801",TMB TV
+http://176.65.146.104:9981/stream/channelid/404211453?profile=pass
+#EXTINF:-1 tvg-id="c82c77bda05c5a3394a01314181e36fa" tvg-chno="51803",KON TV
+http://176.65.146.104:9981/stream/channelid/1031220424?profile=pass
+#EXTINF:-1 tvg-id="1c181b59c5ece776612e97dc92e79858" tvg-chno="51804",TV 1
+http://176.65.146.104:9981/stream/channelid/1494947868?profile=pass
+#EXTINF:-1 tvg-id="3f3ed643f5c0cb8936accb159d2efa94" tvg-chno="51805",TV KAYSERI
+http://176.65.146.104:9981/stream/channelid/1138114111?profile=pass
+#EXTINF:-1 tvg-id="fe99626ea858af2168ab88e746da364c" tvg-chno="51806",KANAL 32
+http://176.65.146.104:9981/stream/channelid/1851955710?profile=pass
+#EXTINF:-1 tvg-id="e1bfa3c44a5b87fb57e814ae105b72e6" tvg-chno="51810",FREEDOM
+http://176.65.146.104:9981/stream/channelid/1151582177?profile=pass
+#EXTINF:-1 tvg-id="dab90b4600f4d771601d0e12adf114dd" tvg-chno="51813",TV42
+http://176.65.146.104:9981/stream/channelid/1175173594?profile=pass
+#EXTINF:-1 tvg-id="ae9bbcd0e5e84727558169b634fe5754" tvg-chno="51814",BENG⅛ T⅛RK HD
+http://176.65.146.104:9981/stream/channelid/1354537902?profile=pass
+#EXTINF:-1 tvg-id="604efeb23612ebe2325e0636d304e4e3" tvg-chno="51815",KOY TV
+http://176.65.146.104:9981/stream/channelid/855527008?profile=pass
+#EXTINF:-1 tvg-id="ff55b4301b378d1ac0b6b89574d14584" tvg-chno="51817",ORDU ALTAS TV
+http://176.65.146.104:9981/stream/channelid/817124863?profile=pass
+#EXTINF:-1 tvg-id="ef0f675c45f5203556c5614ee9d3a2b0" tvg-chno="51819",HABER GLOBAL HD
+http://176.65.146.104:9981/stream/channelid/1550258159?profile=pass
+#EXTINF:-1 tvg-id="2e9c0b557010a9363d89efa51d05d88c" tvg-chno="51821",TV 52
+http://176.65.146.104:9981/stream/channelid/1426824238?profile=pass
+#EXTINF:-1 tvg-id="81a37a93ed1e5282030dae7ce4238fd1" tvg-chno="51823",TV DEN
+http://176.65.146.104:9981/stream/channelid/326804353?profile=pass
+#EXTINF:-1 tvg-id="a48af791526ba9ffaf3ff1d91f365fd3" tvg-chno="51824",TV264
+http://176.65.146.104:9981/stream/channelid/301435556?profile=pass
+#EXTINF:-1 tvg-id="b4c2cb7a321456f60b1103b2865e61fa" tvg-chno="51827",BIR TV
+http://176.65.146.104:9981/stream/channelid/2060174004?profile=pass
+#EXTINF:-1 tvg-id="06e003cd309745eead80159518ad98a9" tvg-chno="51828",EGEMAX TV
+http://176.65.146.104:9981/stream/channelid/1292099590?profile=pass
+#EXTINF:-1 tvg-id="962b0e0120a9acc88b14e30b50626e10" tvg-chno="51840",RIBAT FM
+http://176.65.146.104:9981/stream/channelid/17705878?profile=pass
+#EXTINF:-1 tvg-id="3e714f33a3aa098d0d578a5fde9c23b2" tvg-chno="51841",HG INTERCOM
+http://176.65.146.104:9981/stream/channelid/860844350?profile=pass
+#EXTINF:-1 tvg-id="f6fbac0a3eac529b3e89a27dc5b37be9" tvg-chno="52002",TRT EBA HD
+http://176.65.146.104:9981/stream/channelid/179108854?profile=pass
+#EXTINF:-1 tvg-id="b3ab30e2052341876835a2d37e182ec4" tvg-chno="52004",TURKSAT TANITIM
+http://176.65.146.104:9981/stream/channelid/1647356851?profile=pass
+#EXTINF:-1 tvg-id="474da10ef9a270777846c261b00f7023" tvg-chno="52006",PERSIANA TURKIYE
+http://176.65.146.104:9981/stream/channelid/245452103?profile=pass
+#EXTINF:-1 tvg-id="f32c424252f3650189e315c1009a0690" tvg-chno="52007",WITNESS EYE
+http://176.65.146.104:9981/stream/channelid/1111633139?profile=pass
+#EXTINF:-1 tvg-id="c0665361f0b5e56a3763defe64b6afab" tvg-chno="52200",TV 100 HD
+http://176.65.146.104:9981/stream/channelid/1632855744?profile=pass
+#EXTINF:-1 tvg-id="75eda349e96aa1386836d3d3bd3c7e8e" tvg-chno="52201",EKOTURK HD
+http://176.65.146.104:9981/stream/channelid/1235479925?profile=pass
+#EXTINF:-1 tvg-id="87f1129331a451debefa524a0ebec42e" tvg-chno="52205",SZC
+http://176.65.146.104:9981/stream/channelid/320008583?profile=pass
+#EXTINF:-1 tvg-id="8731aa9fe0720d314000329b2233800a" tvg-chno="52207",GOZDE TV
+http://176.65.146.104:9981/stream/channelid/531247495?profile=pass
+#EXTINF:-1 tvg-id="3223d15ec2c3169f7fb985911602f59e" tvg-chno="52210",GENC TV
+http://176.65.146.104:9981/stream/channelid/1590764338?profile=pass
+#EXTINF:-1 tvg-id="cef7a853d682ceabf3bf00a544c0009d" tvg-chno="52211",AGRO TV
+http://176.65.146.104:9981/stream/channelid/1403582414?profile=pass
+#EXTINF:-1 tvg-id="280ba9515cb5b0606a12349f4dd925a4" tvg-chno="52213",KANAL 3 HD
+http://176.65.146.104:9981/stream/channelid/1370032936?profile=pass
+#EXTINF:-1 tvg-id="1a16a769d2a8e6a83a5f332cfde818c6" tvg-chno="52214",TEK RUMELI TV
+http://176.65.146.104:9981/stream/channelid/1772557850?profile=pass
+#EXTINF:-1 tvg-id="a7133dfe1a5f945c9aeb9e3010ebf474" tvg-chno="52215",EKOL TV HD
+http://176.65.146.104:9981/stream/channelid/2117931943?profile=pass
+#EXTINF:-1 tvg-id="e4c5aa138f3fda2d1c2b90a61e3ab731" tvg-chno="52217",KIBRIS TV HD
+http://176.65.146.104:9981/stream/channelid/329958884?profile=pass
+#EXTINF:-1 tvg-id="75fd175fc7dde217ddf456ccf7e35936" tvg-chno="52220",HT SPOR
+http://176.65.146.104:9981/stream/channelid/1595407733?profile=pass
+#EXTINF:-1 tvg-id="00bbbadf535d6850991b52e655f013c0" tvg-chno="52221",CNBC-E
+http://176.65.146.104:9981/stream/channelid/1606073088?profile=pass
+#EXTINF:-1 tvg-id="66c583c00696ad942d139ebbea3d4ecd" tvg-chno="52222",GZT HD
+http://176.65.146.104:9981/stream/channelid/1082377574?profile=pass
